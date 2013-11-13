@@ -1,1 +1,1 @@
-## [How to install theme via modman?](https://github.com/EcomDev/mbootstrap/wiki/How-to-install-theme-via-modman)
+## [How to install theme via modman?](https://github.com/EcomDev/mbootstrap/wiki/How-to-install-theme-via-modman%3F)
