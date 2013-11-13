@@ -8,13 +8,16 @@ Hello there. Let`s rock your project with Magento Bootstrap theme ;)
 ## Init Magento Bootstrap theme
 
 **Step 1.**
+
 Open your Magento folder in terminal and run `$ modman init` command:
 <pre>
 $ cd path-to-magento-folder/
 $ modman init
 </pre>
 
+
 **Step 2.**
+
 Then clone Magento Bootstrap theme with modman:
 <pre>
 $ modman clone git@github.com:EcomDev/mbootstrap.git
@@ -32,7 +35,9 @@ $ modman repair
 $ modman clean
 </pre>
 
+
 **Step 3.**
+
 Login to Magento admin panel with your browser and check **Allow Symlinks > Yes**
 
 <pre>Admin panel -> System -> Configuration -> Advanced -> Developer</pre>
@@ -41,7 +46,9 @@ Open **Template Settings** tab and make changes.
 
 Save changes.
 
+
 **Step 4.**
+
 Apply Magento Bootstrap theme. Go to:
 
 <pre>Admin panel -> System -> Configuration -> General -> Design</pre>
