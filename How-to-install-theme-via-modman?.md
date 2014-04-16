@@ -20,7 +20,7 @@ $ modman init
 
 Then clone Magento Bootstrap theme with modman:
 <pre>
-$ modman clone git@github.com:EcomDev/mbootstrap.git
+$ modman clone git@github.com:mavenecommerce/mbootstrap.git
 </pre>
 
 By default you will download `master` branch and you need to choose another branch `bootstrap_3.0.0`
