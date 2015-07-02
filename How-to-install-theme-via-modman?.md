@@ -23,13 +23,13 @@ Then clone Magento Bootstrap theme with modman:
 $ modman clone git@github.com:mavenecommerce/mbootstrap.git
 </pre>
 
-By default you will download `master` branch and you need to choose another branch `bootstrap_3.0.0`
+By default you will download `master` branch
 <pre>
 $ cd .modman/mbootstrap/
-$ git checkout bootstrap_3.0.0
+$ git checkout master
 </pre>
 
-So now you need repair links. Back to Magento folder and run in terminal:
+So now you need repair links. Back to Magento folder `/path-to-magento/magento/` and run in terminal:
 <pre>
 $ modman repair
 $ modman clean
